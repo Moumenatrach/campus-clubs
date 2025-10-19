@@ -1,0 +1,31 @@
+
+    .footer-custom {
+        background: linear-gradient(45deg, #6a11cb, #2575fc);
+        color: #fff;
+        padding: 25px 0;
+        font-size: 15px;
+        letter-spacing: 0.3px;
+        box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.1);
+        width: 100%;
+    }
+
+    .footer-custom p {
+        margin: 0;
+        font-weight: 400;
+        opacity: 0.9;
+    }
+
+    .footer-custom .social-icon {
+        color: #fff;
+        font-size: 20px;
+        margin: 0 8px;
+        transition: all 0.3s ease;
+        text-decoration: none;
+    }
+
+    .footer-custom .social-icon:hover {
+        transform: translateY(-3px);
+        color: #ffd700;
+        opacity: 1;
+    }
+
